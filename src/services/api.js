@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:5294';
+const API_BASE_URL = 'http://sarak8518-001-site1.stempurl.com/';
 
 const api = axios.create({
     baseURL: API_BASE_URL,

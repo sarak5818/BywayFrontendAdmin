@@ -35,7 +35,7 @@ const AdminLayout = ({ children }) => {
             <aside className="w-64 bg-white flex flex-col justify-between shadow-lg fixed h-full">
                 <div>
                     <div className="p-6 flex items-center space-x-2">
-                        <img src="/byway-logo.png" alt="logo" className="w-16 h-8" />
+                        <img src={`${import.meta.env.BASE_URL}byway-logo.png`} alt="logo" className="w-16 h-8" />
                         <span className=""></span>
                     </div>
 
