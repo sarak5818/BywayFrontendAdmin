@@ -10,5 +10,10 @@ export default defineConfig({
 
   base: "/BywayFrontendAdmin",
 
+<<<<<<< HEAD
  
 })
+=======
+
+})
+>>>>>>> 918d3b3 (Update package.json, api.js, vite.config.js)
