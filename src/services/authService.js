@@ -53,7 +53,7 @@ export const authService = {
                 }
             }
 
-            if (!loginSuccess && email === "admin@byway.com" && password === "123456") {
+            if (!loginSuccess && email === "admin@byway.com" && password === "Admin@124") {
                 console.log(" All endpoints failed, using mock login");
 
                 const mockUser = {
