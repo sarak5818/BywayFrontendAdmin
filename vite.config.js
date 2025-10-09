@@ -8,7 +8,7 @@ export default defineConfig({
     tailwindcss()
   ],
 
-  base: "/BywayFrontendAdmin",
+  base: "/BywayFrontendAdmin/",
 })
 
 
